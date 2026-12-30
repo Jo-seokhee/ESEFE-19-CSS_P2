@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>transition</title>
+    <!-- 전환 -->
+    <style>
+      div img {
+        width: 200px;
+        opacity: 0.5;
+        /* transition-property: width, opacity; */
+        /* 전환 과정 transition-property: 속성명: 값 숫자 가 있는 것만 ; */
+        /* transition-duration: 0.5s, 2s; */
+        /*시간*/
+        /* transition-delay: 0s; */
+        /*지체 시간*/
+        /* transition-timing-function: cubic-bezier(0, 0.84, 0.63, 0.39); */
+        /*속도, linear, ease-느리게, ease-in, out, in-out*/
+        transition: 0.2s 0s cubic-bezier(0, 0.84, 0.63, 0.39);
+        /*역방향*/
+      }
+
+      div:hover img {
+        width: 400px;
+        opacity: 1;
+        /*정방향*/
+        transition: 0.5s 0s cubic-bezier(0, 0.84, 0.63, 0.39);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <img src="imgs/sample1.jpg" alt="" />
+    </div>
+  </body>
+</html>

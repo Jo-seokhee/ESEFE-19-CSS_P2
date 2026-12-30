@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gradient</title>
+    <style>
+      .box {
+        width: 300px;
+        height: 300px;
+        border: 1px solid;
+        margin: 2rem auto;
+      }
+      .linear {
+        /* 선형 그레디언트, background:linear-gradient(방향(45deg, 각도), 색상 위치(시작), 색상 위치)*/
+        background: linear-gradient(#000 25%, #fff 25%, #fff 80%, #000 80%);
+        /*위치가 없으면 개수 별로 자동 맞춤한다.*/
+      }
+      /*방사형 그레디언트,  redial gradient
+      background: radial-gradient(모양[위치] at 중심점의 좌표,색상 위치, 색상 위치 )
+       모양 circle, ellipse 
+       모양[위치, closest-side, farthest-side, closest-corner, farthest-corner]*/
+      .radial {
+        height: 200px;
+        background: radial-gradient(circle farthest-corner at 0% 0%, #fff 0%, #000 100%);
+      }
+
+      /*앵글러(연필깍이 같은 모양) conic-gradient(각도 at 중심점,색상 위치, 색상 위치)*/
+      .conic {
+        background: conic-gradient(from 180deg at 50% 50%, #fff 0%, #000 100%);
+      }
+
+      .diamond {
+        background:
+          linear-gradient(to bottom right, #fff 0%, #f00 25%, #000 50%) bottom right / 50% 50% no-repeat,
+          linear-gradient(to bottom left, #fff 0%, #f00 25%, #000 50%) bottom left / 50% 50% no-repeat,
+          linear-gradient(to top left, #fff 0%, #f00 25%, #000 50%) top left / 50% 50% no-repeat,
+          linear-gradient(to top right, #fff 0%, #f00 25%, #000 50%) top right / 50% 50% no-repeat;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Gradient</h1>
+    <div class="box linear">linear gradient</div>
+    <div class="box radial">Radial gradient</div>
+    <div class="box conic">conic gradient</div>
+    <div class="box diamond">Radial gradient</div>
+  </body>
+</html>
